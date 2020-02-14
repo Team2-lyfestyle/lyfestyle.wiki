@@ -1,1 +1,1 @@
-![Wireframe](diagrams/wireframe.png)
+![Wireframe](https://github.com/Team2-lyfestyle/lyfestyle/blob/master/diagrams/wireframe.png)
