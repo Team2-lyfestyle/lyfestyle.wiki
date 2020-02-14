@@ -6,7 +6,6 @@
 ### The purpose of this document is to provide a detailed description of the mobile app lyfestyle. Lyfestyle is social media app designed and geared towards fitness users. Users will have the ability to create posts that varies from photos or blog posts and also have the ability to discover new workouts depending on fitness levels.
 
 ## 2. Requirements
-### <details open> 
 <summary>Functional Requirements</summary>
 
  **ID:FR1 - _User Signup_**
@@ -33,5 +32,3 @@
   - Description: The home (news feed) should receive the posts the user has posted or sees from other users and display them to the user.
   -  Rationale: Allow the users to see the posts 
   - Dependency: FR1, FR3
-
-</details> 
