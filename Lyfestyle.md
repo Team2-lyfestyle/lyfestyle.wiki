@@ -1,1 +1,37 @@
 ![Wireframe](https://github.com/Team2-lyfestyle/lyfestyle/blob/master/diagrams/wireframe.png)
+
+*** 
+
+## 1. Introduction
+### The purpose of this document is to provide a detailed description of the mobile app lyfestyle. Lyfestyle is social media app designed and geared towards fitness users. Users will have the ability to create posts that varies from photos or blog posts and also have the ability to discover new workouts depending on fitness levels.
+
+## 2. Requirements
+### <details open> 
+<summary>Functional Requirements</summary>
+
+ **ID:FR1 - _User Signup_**
+  - Description: User has the ability to create a user profile by signing up.
+  - Rationale: In order for the user to register. 
+  - Dependency: None
+
+ **ID:FR2 - _User Login_**
+  - Description: The user can login to access their account.
+  - Rationale: In order for the user to login.
+  - Dependency: FR1
+
+ **ID:FR3 - _Create Posts_**
+  - Description: Creating posts will redirect user to add post page.
+  - Rationale: To create posts pertaining to the user.
+  - Dependency: FR1, FR2
+
+ **ID:FR4 - _Create Tips_**
+  - Description: Creating blog will redirect user to add tips page. 
+  - Rationale: To create blogs pertaining to the user.
+  - Dependency: FR1, FR2
+
+ **ID:FR5 - _News Feed_**
+  - Description: The home (news feed) should receive the posts the user has posted or sees from other users and display them to the user.
+  -  Rationale: Allow the users to see the posts 
+  - Dependency: FR1, FR3
+
+</details> 
