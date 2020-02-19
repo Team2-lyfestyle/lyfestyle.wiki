@@ -36,4 +36,21 @@
  **ID:FR6 - _Training_**
   - Description: The training should contain the types of workouts for the users and display them to the user depending on the users fitness level.
   -  Rationale: Allow the users to see the different types of trainings.
-  - Dependency: FR1, FR3
+  - Dependency: FR1
+
+ **ID:FR7 - _Messaging_**
+  - Description: The messaging screen should allow users to message other users.
+  -  Rationale: Allow the users message one another.
+  - Dependency: FR1
+
+ **ID:FR8 - _Search_**
+  - Description: The search screen should allow users to search for other users, training, and nutrition posts.
+  -  Rationale: Allow the users to search for training, nutrition, and other users.
+  - Dependency: FR1
+
+ **ID:FR9 - Profile**
+  - Description: The profile screen should allow users to see their posts.
+  -  Rationale: Allow the users to see the posts they have posted.
+  - Dependency: FR1, FR5
+
+
