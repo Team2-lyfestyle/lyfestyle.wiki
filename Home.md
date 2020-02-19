@@ -33,7 +33,7 @@
   -  Rationale: Allow the users to see the posts 
   - Dependency: FR1, FR3
 
- **ID:FR5 - _Training_**
+ **ID:FR6 - _Training_**
   - Description: The training should contain the types of workouts for the users and display them to the user depending on the users fitness level.
   -  Rationale: Allow the users to see the different types of trainings.
   - Dependency: FR1, FR3
