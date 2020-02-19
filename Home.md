@@ -32,3 +32,8 @@
   - Description: The home (news feed) should receive the posts the user has posted or sees from other users and display them to the user.
   -  Rationale: Allow the users to see the posts 
   - Dependency: FR1, FR3
+
+ **ID:FR5 - _Training_**
+  - Description: The training should contain the types of workouts for the users and display them to the user depending on the users fitness level.
+  -  Rationale: Allow the users to see the different types of trainings.
+  - Dependency: FR1, FR3
