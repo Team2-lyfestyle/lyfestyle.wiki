@@ -48,7 +48,7 @@
   -  Rationale: Allow the users to search for training, nutrition, and other users.
   - Dependency: FR1
 
- **ID:FR9 - Profile**
+ **ID:FR9 - _Profile_**
   - Description: The profile screen should allow users to see their posts.
   -  Rationale: Allow the users to see the posts they have posted.
   - Dependency: FR1, FR5
@@ -56,23 +56,23 @@
 
 <summary>Nonfunctional Requirements</summary>
 
- **ID:NFR1 - Accessibility**
+ **ID:NFR1 - _Accessibility_**
   - Description: The mobile application will be user-friendly and accommodating to users with visual and physical disabilities.
 
- **ID:NFR2 - Availability**
+ **ID:NFR2 - _Availability_**
   - Description: The application is completely functional at all times as long as the user has an internet connection. All updates to the application will be continuously integrated and will not result in downtime.
 
- **ID:NFR3 - Efficiency**
+ **ID:NFR3 - _Efficiency_**
   - Description: All user input is processed instantaneously. Resources from the database will be loaded asynchronously and will depend solely on the user's internet speed.
 
- **ID:NFR4 - Reliability**
+ **ID:NFR4 - _Reliability_**
   - Description: The application will be dependent solely on Firebase.
 
- **ID:NFR5 - Maintainability**
+ **ID:NFR5 - _Maintainability_**
   - Description: The code base will utilize best software engineering practices. The application will be designed to be extensible. 
 
- **ID:NFR6 - Interoperability**
+ **ID:NFR6 - _Interoperability_**
   - Description: The mobile application will be completely functional on both iOS and Android.
 
- **ID:NFR7 - Confidentiality**
+ **ID:NFR7 - _Confidentiality_**
   - Description: All sensitive user data will be accessible only to authorized users. Authorization will be controlled through Firebase.
