@@ -55,6 +55,7 @@
 
 
 <summary>Nonfunctional Requirements</summary>
+
  **ID:NFR1 - Accessibility**
   - Description: The mobile application will be user-friendly and accommodating to users with visual and physical disabilities.
 
