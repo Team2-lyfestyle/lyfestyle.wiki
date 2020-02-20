@@ -54,3 +54,24 @@
   - Dependency: FR1, FR5
 
 
+<summary>Nonfunctional Requirements</summary>
+ **ID:NFR1 - Accessibility**
+  - Description: The mobile application will be user-friendly and accommodating to users with visual and physical disabilities.
+
+ **ID:NFR2 - Availability**
+  - Description: The application is completely functional at all times as long as the user has an internet connection. All updates to the application will be continuously integrated and will not result in downtime.
+
+ **ID:NFR3 - Efficiency**
+  - Description: All user input is processed instantaneously. Resources from the database will be loaded asynchronously and will depend solely on the user's internet speed.
+
+ **ID:NFR4 - Reliability**
+  - Description: The application will be dependent solely on Firebase.
+
+ **ID:NFR5 - Maintainability**
+  - Description: The code base will utilize best software engineering practices. The application will be designed to be extensible. 
+
+ **ID:NFR6 - Interoperability**
+  - Description: The mobile application will be completely functional on both iOS and Android.
+
+ **ID:NFR7 - Confidentiality**
+  - Description: All sensitive user data will be accessible only to authorized users. Authorization will be controlled through Firebase.
