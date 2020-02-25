@@ -49,7 +49,7 @@
   - Dependency: FR1
 
  **ID:FR9 - _Profile_**
-  - Description: The profile screen should allow users to see their posts.
+  - Description: The profile screen should allow users to see their posts and personal information. It should also allow editing of personal information
   -  Rationale: Allow the users to see the posts they have posted.
   - Dependency: FR1, FR5
 
