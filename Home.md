@@ -4,7 +4,7 @@
 *** 
 
 ## 1. Introduction
-### The purpose of this document is to provide a detailed description of the mobile app lyfestyle. Lyfestyle is social media app designed and geared towards fitness users. Users will have the ability to create posts that varies from photos or blog posts and also have the ability to discover new workouts depending on fitness levels.
+### The purpose of this document is to provide a detailed description of the mobile app lyfestyle. Lyfestyle is social media app designed and geared towards fitness users. Users will have the ability to create posts that will document their fitness journey and also have the ability to discover new workouts while they're at it.
 
 ## 2. Requirements
 ### Functional Requirements
@@ -20,22 +20,17 @@
   - Dependency: FR1
 
  **ID:FR3 - _Create Posts_**
-  - Description: Creating posts will redirect user to add post page.
+  - Description: Creating posts will redirect the user to add post page.
   - Rationale: To create posts pertaining to the user.
   - Dependency: FR1, FR2
 
- **ID:FR4 - _Create Tips_**
-  - Description: Creating blog will redirect user to add tips page. 
-  - Rationale: To create blogs pertaining to the user.
-  - Dependency: FR1, FR2
-
- **ID:FR5 - _News Feed_**
+ **ID:FR4 - _News Feed_**
   - Description: The home (news feed) should receive the posts the user has posted or sees from other users and display them to the user.
   -  Rationale: Allow the users to see the posts 
   - Dependency: FR1, FR3
 
  **ID:FR6 - _Training_**
-  - Description: The training should contain the types of workouts for the users and display them to the user depending on the users fitness level.
+  - Description: The training should contain the types of workouts for the users and display them to the user. 
   -  Rationale: Allow the users to see the different types of trainings.
   - Dependency: FR1
 
@@ -44,13 +39,13 @@
   -  Rationale: Allow the users message one another.
   - Dependency: FR1
 
- **ID:FR8 - _Search_**
-  - Description: The search screen should allow users to search for other users, training, and nutrition posts.
-  -  Rationale: Allow the users to search for training, nutrition, and other users.
+ **ID:FR8 - Explore/Search**
+  - Description: The search screen should allow users to search for other users.
+  -  Rationale: Allow the users to search for other users to befriend them.
   - Dependency: FR1
 
  **ID:FR9 - _Profile_**
-  - Description: The profile screen should allow users to see their posts and personal information. It should also allow editing of personal information
+  - Description: The profile screen should allow users to see their posts and personal information. It should also allow editing of personal information.
   -  Rationale: Allow the users to see the posts they have posted.
   - Dependency: FR1, FR5
 
@@ -70,10 +65,10 @@
   - Description: The application will be dependent solely on Firebase.
 
  **ID:NFR5 - _Maintainability_**
-  - Description: The code base will utilize best software engineering practices. The application will be designed to be extensible. 
+  - Description: The codebase will utilize the best software engineering practices. The application will be designed to be extensible. 
 
  **ID:NFR6 - _Interoperability_**
   - Description: The mobile application will be completely functional on both iOS and Android.
 
  **ID:NFR7 - _Confidentiality_**
-  - Description: All sensitive user data will be accessible only to authorized users. Authorization will be controlled through Firebase.
+  - Description: All sensitive user data will be accessible only to authorized users. The authorization will be controlled through Firebase.
