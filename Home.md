@@ -4,7 +4,7 @@
 *** 
 
 ## 1. Introduction
-### The purpose of this document is to provide a detailed description of the mobile app lyfestyle. Lyfestyle is social media app designed and geared towards fitness users. Users will have the ability to create posts that will document their fitness journey and also have the ability to discover new workouts while they're at it.
+### The purpose of this document is to provide a detailed description of the mobile app lyfestyle. Lyfestyle is a social media app designed and geared towards fitness users. Users will have the ability to create posts that will document their fitness journey and also have the ability to discover new workouts while they're at it.
 
 ## 2. Requirements
 ### Functional Requirements
@@ -20,7 +20,7 @@
   - Dependency: FR1
 
  **ID:FR3 - _Create Posts_**
-  - Description: Creating posts will redirect the user to add post page.
+  - Description: Creating posts will redirect the user to the post page.
   - Rationale: To create posts pertaining to the user.
   - Dependency: FR1, FR2
 
@@ -29,25 +29,25 @@
   -  Rationale: Allow the users to see the posts 
   - Dependency: FR1, FR3
 
- **ID:FR6 - _Training_**
+ **ID:FR5 - _Training_**
   - Description: The training should contain the types of workouts for the users and display them to the user. 
-  -  Rationale: Allow the users to see the different types of trainings.
+  -  Rationale: Allow users to see different types of training.
   - Dependency: FR1
 
- **ID:FR7 - _Messaging_**
+ **ID:FR6 - _Messaging_**
   - Description: The messaging screen should allow users to message other users.
   -  Rationale: Allow the users message one another.
   - Dependency: FR1
 
- **ID:FR8 - Explore/Search**
+ **ID:FR7 - Explore/Search**
   - Description: The search screen should allow users to search for other users.
   -  Rationale: Allow the users to search for other users to befriend them.
   - Dependency: FR1
 
- **ID:FR9 - _Profile_**
+ **ID:FR8 - _Profile_**
   - Description: The profile screen should allow users to see their posts and personal information. It should also allow editing of personal information.
   -  Rationale: Allow the users to see the posts they have posted.
-  - Dependency: FR1, FR5
+  - Dependency: FR1, FR4
 
 
 ### Nonfunctional Requirements
