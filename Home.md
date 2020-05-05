@@ -1,5 +1,6 @@
 ![Wireframe](https://github.com/Team2-lyfestyle/lyfestyle/blob/master/diagrams/wireframe.png)
 
+<a href="https://ibb.co/4VsnK8X"><img src="https://i.ibb.co/z48TQXB/UML-Class-UML-Class.png" alt="UML-Class-UML-Class" border="0"></a>
 
 <a href="https://ibb.co/vDy6w9W"><img src="https://i.ibb.co/zN9Tndg/Lyfestyle-ER-Diagram-2.png" alt="Lyfestyle-ER-Diagram-2" border="0"></a>
 *** 
