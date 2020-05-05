@@ -1,6 +1,7 @@
 ![Wireframe](https://github.com/Team2-lyfestyle/lyfestyle/blob/master/diagrams/wireframe.png)
 
-<a href="https://ibb.co/PcvxnKZ"><img src="https://i.ibb.co/wSFyXVN/Lyfestyle-ER-Diagram-1.png" alt="Lyfestyle-ER-Diagram-1" border="0"></a>
+
+<a href="https://ibb.co/vDy6w9W"><img src="https://i.ibb.co/zN9Tndg/Lyfestyle-ER-Diagram-2.png" alt="Lyfestyle-ER-Diagram-2" border="0"></a>
 *** 
 
 ## 1. Introduction
